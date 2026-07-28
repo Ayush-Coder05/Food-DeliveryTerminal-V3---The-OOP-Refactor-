@@ -14,12 +14,12 @@ Users can browse the food menu, place multiple orders, generate an itemized bill
 
 #  Features
 
-- 🍕 Interactive food menu with prices
-- 🛒 Place multiple orders in one session
-- 🧾 Generate an itemized bill
-- 💸 Automatic 10% discount on orders above ₹500
-- 🔄 Object-Oriented design using the four pillars of OOP
-- 📦 Clean and modular project structure
+- Interactive food menu with prices
+- Place multiple orders in one session
+- Generate an itemized bill
+- Automatic 10% discount on orders above ₹500
+- Object-Oriented design using the four pillars of OOP
+- Clean and modular project structure
 
 ---
 
